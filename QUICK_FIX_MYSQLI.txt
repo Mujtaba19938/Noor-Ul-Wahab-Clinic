@@ -1,0 +1,42 @@
+================================================================================
+  QUICK FIX: Enable mysqli Extension in XAMPP
+================================================================================
+
+STEP 1: Open php.ini File
+--------------------------
+1. Open XAMPP Control Panel
+2. Click "Config" button next to Apache
+3. Click "PHP (php.ini)" 
+   OR
+   Manually open: C:\xampp\php\php.ini
+
+STEP 2: Enable mysqli Extension
+--------------------------------
+1. Press Ctrl + F (Find)
+2. Search for: extension=mysqli
+3. You'll find: ;extension=mysqli
+4. Remove the semicolon: extension=mysqli
+5. Save the file (Ctrl + S)
+
+STEP 3: Restart Apache
+-----------------------
+1. In XAMPP Control Panel
+2. Stop Apache
+3. Wait 2 seconds
+4. Start Apache
+5. Verify it's running (green)
+
+STEP 4: Test
+------------
+Visit: http://localhost:8000/NoorClinic/backend/check_php_extensions.php
+
+You should see: ✅ mysqli extension is ENABLED
+
+STEP 5: Test Booking Form
+--------------------------
+1. Submit the appointment form
+2. Check console - should work now!
+3. Check database - appointment should be saved
+
+================================================================================
+

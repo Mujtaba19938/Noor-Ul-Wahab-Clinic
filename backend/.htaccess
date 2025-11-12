@@ -1,0 +1,20 @@
+# Dr. Noor ul Wahab Clinic - Admin URL Rewriting
+# This file enables clean URLs for admin access
+
+RewriteEngine On
+
+# Redirect /admin to admin_login.php
+RewriteRule ^admin$ admin_login.php [L]
+
+# Optional: Redirect /admin/ to admin_login.php
+RewriteRule ^admin/$ admin_login.php [L]
+
+# Security: Prevent directory listing
+Options -Indexes
+
+# Security: Protect sensitive files
+<FilesMatch "\.(sql|log|ini)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
